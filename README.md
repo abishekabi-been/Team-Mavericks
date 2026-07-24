@@ -496,8 +496,6 @@ sequenceDiagram
 
 ---
 
-*Built with ❤️ for the Hackathon by Team Mavericks.*
-
 ```
 
 ```3
