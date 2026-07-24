@@ -24,7 +24,7 @@
 ## 🛑 2. Problem Statement and Solution
 
 ### The Specific Problem
-Modern enterprise Security Operations Centers (SOCs) are failing under the weight of three critical operational bottlenecks, leading to dangerously high Mean Time to Detect (MTTD) and Mean Time to Respond (MTTR):
+Modern enterprise Security Operations Centers (SOCs) are failing under the weight of critical operational bottlenecks, leading to dangerously high Mean Time to Detect (MTTD) and Mean Time to Respond (MTTR):
 1.  **Contextual Blindness & Alert Fatigue:** Analysts are drowning in thousands of raw, disjointed telemetry events daily. Legacy SIEMs flag individual anomalies (e.g., a failed login, a dropped packet) but fail to correlate them into a cohesive attack narrative, forcing humans to piece together the puzzle manually.
 2.  **The "Black Box" Trust Deficit:** AI is increasingly used in cybersecurity, but security analysts cannot blindly trust black-box algorithms that offer no forensic evidence or mathematical justification for their conclusions.
 3.  **Data Sovereignty & Privacy Risks:** Offloading sensitive enterprise network topologies, vulnerability logs, and active attack telemetry to third-party cloud AI vendors (e.g., OpenAI, Anthropic) introduces unacceptable IP leakage and regulatory non-compliance.
